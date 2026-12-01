@@ -1,0 +1,52 @@
+# Calculator in AchillesPY
+# Demonstrates structs, match/case, pipelines, error handling, and AOT native compilation
+
+struct Expr:
+    op: str
+    left: float
+    right: float
+
+def evaluate(e: Expr) -> float:
+    match e:
+        case Expr("+", a, b):
+            return a + b
+        case Expr("-", a, b):
+            return a - b
+        case Expr("*", a, b):
+            return a * b
+        case Expr("/", a, b):
+            if b == 0.0:
+                throw "Division by zero in calculator"
+            return a / b
+        case Expr("^", a, b):
+            return math.pow(a, b)
+        case Expr(op, _, _):
+            throw "Unknown operator: {op}"
+
+def format_expr(e: Expr) -> str:
+    return "{e.left} {e.op} {e.right}"
+
+const expressions = [
+    Expr("+", 12.5, 7.5),
+    Expr("-", 100.0, 58.0),
+    Expr("*", 6.0, 7.0),
+    Expr("/", 84.0, 2.0),
+    Expr("^", 2.0, 8.0),
+    Expr("/", 10.0, 0.0),
+    Expr("%", 9.0, 4.0)
+]
+
+print("=== AchillesPY Calculator ===")
+let results = []
+
+for expr in expressions:
+    try:
+        const val = evaluate(expr)
+        print("  {format_expr(expr)} = {val}")
+        results.append(val)
+    catch err:
+        print("  {format_expr(expr)} -> ERROR: {err}")
+
+const total = results |> sum
+const highest = results |> max
+print("Valid results: {len(results)} | Sum: {total} | Max: {highest}")

@@ -1,0 +1,24 @@
+# Data pipelines and arrow lambdas in AchillesPY
+
+const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# Double every number and sum them up
+const doubled_sum = [1, 2, 3] |> map(fn(x) => x * 2) |> sum
+print("Doubled sum of [1, 2, 3]: {doubled_sum}")
+
+# Filter even numbers, square them, take first 3, and sum
+const top_even_squares = numbers |> filter(fn(n) => n % 2 == 0) |> map(fn(n) => n * n) |> take(3)
+print("First 3 even squares: {top_even_squares}")
+print("Sum of first 3 even squares: {top_even_squares |> sum}")
+
+# String pipeline
+const words = ["  achilles ", " py ", " native "]
+const title = words |> map(strip) |> map(upper) |> join(" - ")
+print("Banner: {title}")
+
+# Custom function in a pipeline with placeholder `_`
+def scale_and_shift(x: int, factor: int, offset: int) -> int:
+    return x * factor + offset
+
+const transformed = 10 |> scale_and_shift(_, 3, 5)
+print("10 scaled by 3 + 5 = {transformed}")

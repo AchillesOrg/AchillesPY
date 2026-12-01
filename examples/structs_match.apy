@@ -1,0 +1,50 @@
+# Structs and pattern matching in AchillesPY
+
+struct Point:
+    x: float
+    y: float
+
+struct Circle:
+    center: Point
+    radius: float
+
+def describe_point(p: Point) -> str:
+    match p:
+        case Point(0.0, 0.0):
+            return "origin"
+        case Point(0.0, y):
+            return "on the y-axis at y={y}"
+        case Point(x, 0.0):
+            return "on the x-axis at x={x}"
+        case Point(x, y) if x == y:
+            return "on the diagonal ({x}, {y})"
+        case Point(x, y):
+            return "point at ({x}, {y})"
+
+const pts = [
+    Point(0.0, 0.0),
+    Point(0.0, 5.0),
+    Point(3.0, 0.0),
+    Point(4.0, 4.0),
+    Point(2.0, 7.0)
+]
+
+for p in pts:
+    print("{p} -> {describe_point(p)}")
+
+const unit_circle = Circle(Point(0.0, 0.0), 1.0)
+print("Shape: {unit_circle}")
+
+def classify_code(code: int) -> str:
+    match code:
+        case 200 | 201 | 204:
+            return "success"
+        case 400 | 404:
+            return "client error"
+        case 500:
+            return "server error"
+        case _:
+            return "unknown status ({code})"
+
+for c in [200, 404, 500, 418]:
+    print("HTTP {c}: {classify_code(c)}")

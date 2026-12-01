@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "achillespy"
+version = "0.1.0"
+description = "AchillesPY: a Python-inspired programming language with pipelines, structs, pattern matching, and arrow lambdas"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+achpy = "achillespy.cli:main"
+achillespy = "achillespy.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["achillespy*"]

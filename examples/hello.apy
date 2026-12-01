@@ -1,0 +1,18 @@
+# Hello World in AchillesPY
+
+const LANGUAGE = "AchillesPY"
+const VERSION = 1
+
+def greet(name: str, excited: bool = True) -> str:
+    if excited:
+        return "Hello, {name}! Welcome to {LANGUAGE} v{VERSION}!"
+    return "Hello, {name}."
+
+print(greet("World"))
+print(greet("Achilles", False))
+
+let count: int = 3
+while count > 0:
+    print("Countdown: {count}")
+    count -= 1
+print("Liftoff!")
