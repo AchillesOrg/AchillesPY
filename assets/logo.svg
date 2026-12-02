@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AchillesPY logo">
+  <g id="backdrop">
+    <rect width="512" height="512" fill="#0A0A0A"/>
+    <path d="M16,16 H496 V496 H16 Z M32,32 V480 H480 V32 Z" fill="#2A2A2A" fill-rule="evenodd"/>
+    <path d="M16,16 H72 V32 H32 V72 H16 Z M496,16 H440 V32 H480 V72 H496 Z M16,496 H72 V480 H32 V440 H16 Z M496,496 H440 V480 H480 V440 H496 Z" fill="#EAEAEA"/>
+  </g>
+  <g id="icon">
+    <!-- Upper brutalist interlock half (white) with crisp 24px dark gap -->
+    <polygon points="96,96 312,96 312,244 176,244 176,332 96,332" fill="#EAEAEA"/>
+    <rect x="148" y="144" width="36" height="36" fill="#0A0A0A"/>
+    <!-- Lower brutalist interlock half (signal gold) mirrored cleanly -->
+    <polygon points="416,416 200,416 200,268 336,268 336,180 416,180" fill="#FACC15"/>
+    <rect x="328" y="332" width="36" height="36" fill="#0A0A0A"/>
+  </g>
+</svg>

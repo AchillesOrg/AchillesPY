@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="AchillesPY logo" width="72" height="72" />
+
 # AchillesPY (`achpy`)
 
 **Python-like readability, compiled into standalone native executables without an interpreter dependency.**
