@@ -1,4 +1,4 @@
-<img src="assets/logo.svg" alt="AchillesPY logo" width="72" height="72" />
+<img src="assets/logo.svg" alt="AchillesPY logo" width="128" height="128" />
 
 # AchillesPY (`achpy`)
 
