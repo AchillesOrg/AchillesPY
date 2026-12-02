@@ -16,6 +16,12 @@ AchillesPY (`.apy`) is a zero-dependency, Python-inspired programming language f
 - **Optional Type Annotations** — runtime-checked parameter, variable, field, and return types (`def add(a: int, b: int) -> int:`).
 - **String Interpolation** — `"Hello, {name}!"`, lists, dicts, `for`/`while`/`if`/`elif`/`else`, `try`/`catch`/`throw`, closures, recursion, and a rich built-in standard library.
 
+## Quick Install
+
+```sh
+curl -fsSL https://hub.mandrusia.tech/AchillesOrg/AchillesPY/raw/main/install.sh | sh
+```
+
 ## Installation
 
 Requires Python 3.10+ (zero external runtime dependencies) and a system C compiler (`cc`, `clang`, or `gcc`) for `achpy build`.
