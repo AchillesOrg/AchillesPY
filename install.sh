@@ -4,7 +4,7 @@ set -eu
 REPO="AchillesOrg/AchillesPY"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/bin}"
 VENV_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/achillespy-venv"
-REPO_URL="https://hub.mandrusia.tech/$REPO.git"
+REPO_URL="https://hub.mandrusia.com/$REPO.git"
 
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT

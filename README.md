@@ -19,7 +19,7 @@ AchillesPY (`.apy`) is a zero-dependency, Python-inspired programming language f
 ## Quick Install
 
 ```sh
-curl -fsSL https://hub.mandrusia.tech/AchillesOrg/AchillesPY/raw/main/install.sh | sh
+curl -fsSL https://hub.mandrusia.com/AchillesOrg/AchillesPY/raw/main/install.sh | sh
 ```
 
 ## Installation
